@@ -1,7 +1,18 @@
 {
   "addons": {
     "merchpilot-local@local.invalid": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.10.0",
+          "update_link": "https://raw.githubusercontent.com/Koch-D/MerchPilot-Updates/main/releases/MerchPilot-0.10.0.xpi",
+          "update_hash": "sha256:6405433b8a59178f9f594d89ce535eaf2f64efa812c1b7bbb37dfc54b249b080",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
