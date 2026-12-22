@@ -3,6 +3,16 @@
     "merchpilot-local@local.invalid": {
       "updates": [
         {
+          "version": "0.17.0",
+          "update_link": "https://raw.githubusercontent.com/Koch-D/MerchPilot-Updates/main/releases/MerchPilot-0.17.0.xpi",
+          "update_hash": "sha256:9cceb190b1b3f3a48c0f1b88d5058004aa80547d16c8642b4589b14a61bef1d5",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        },
+        {
           "version": "0.16.0",
           "update_link": "https://raw.githubusercontent.com/Koch-D/MerchPilot-Updates/main/releases/MerchPilot-0.16.0.xpi",
           "update_hash": "sha256:83d0008a62859fc03c77af6854f361c165b615e6a59690463cd9c88174b028bb",
